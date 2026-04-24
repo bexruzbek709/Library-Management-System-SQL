@@ -5,10 +5,10 @@ This project is a relational database designed to manage a library system using 
 
 ## Database Structure
 The project includes the following tables:
-- `Authors`: BEHRUZ ALIMBOYEV
-- `Books`: BEHRUZ ALIMBOYEV
-- `Members`: BEHRUZ ALIMBOYEV
-- `Loans`: BEHRUZ ALIMBOYEV
+- `Authors`:
+- `Books`: 
+- `Members`:
+- `Loans`: 
 
 ## How to use
 1. Download the `database_setup.sql` file.
